@@ -4,7 +4,7 @@ Plugin de [Nicotine+](https://nicotine-plus.org) con una interfaz web para
 buscar y descargar los tracks de una playlist desde Soulseek. Tú eliges qué
 bajar de cada track — nada se descarga solo.
 
-> ### 📖 [Ver el tutorial visual, paso a paso](https://darvosis.github.io/GrabList_releases/)
+> ### 📖 [Ver el tutorial visual, paso a paso](https://darvosis.github.io/GrabList_releases/tutorial/)
 > La forma más fácil de arrancar si no eres técnico: instalación y primeros
 > pasos, con capturas, sin salir del navegador.
 >
