@@ -12,6 +12,19 @@ bajar de cada track — nada se descarga solo.
 > paso a paso (también queda una copia en `Música/DJAssist Grabber/`
 > después de instalar).
 
+> [!WARNING]
+> **GrabList funciona dentro de Nicotine+, y una versión nueva de Nicotine+
+> puede dejarlo sin funcionar.** Nicotine+ cambia por dentro de una versión
+> a otra. La v1.5 ya está adaptada a lo que viene en Nicotine+ 3.4, pero no
+> hay garantía para las siguientes. Si después de actualizar Nicotine+
+> GrabList deja de buscar o de bajar temas, escribe a
+> [@darvosis](https://www.instagram.com/darvosis/) y, mientras se arregla,
+> vuelve a instalar la versión anterior de Nicotine+.
+>
+> Estamos trabajando en una **versión standalone**, más robusta: un solo
+> programa para instalar, sin Nicotine+ a la vista y sin depender de sus
+> cambios.
+
 ## Instalación
 
 **No hace falta usar la Terminal.**

@@ -399,22 +399,47 @@ Qué significa cada estado:
   Manual                  Parece un loop, sample, acapella o edit
                           personal, que casi nunca están en Soulseek.
                           "Buscar pendientes" se lo salta, pero puedes
-                          presionar "Buscar" en esa fila igual.
+                          elegir "Buscar" en el menú "···" de esa fila.
   Ya lo tienes            Ya está en tu colección de Rekordbox (misma
                           versión). "Buscar pendientes" se lo salta. Si
-                          igual lo quieres bajar, presiona "Buscar igual".
+                          igual lo quieres bajar, elige "Buscar igual"
+                          en el menú "···" de esa fila.
 
 La columna "Mejor archivo" resume cada tema: el formato del mejor
 candidato y si su dueño lo puede mandar al toque ("slot libre") o hay
 fila ("en cola"), la velocidad mientras se baja, o el formato y peso de
 lo que ya bajaste.
 
+Las columnas "BPM" y "Key" muestran el tempo y la tonalidad de los temas
+que ya tienes ("Descargado" y "Ya lo tienes"), para armar el orden de un
+set. Salen de lo que analizó Rekordbox, si ese archivo está en tu
+colección; si no, de los tags del archivo, que muchos traen (sobre todo
+los comprados en tiendas). La key va en Camelot (8A, 11B...), como en
+Rekordbox; al pasar el mouse muestra también la tonalidad (8A = Am) y de
+dónde salió el dato.
+
+Si ni Rekordbox ni los tags los traen, GrabList los calcula solo a partir
+del audio, mientras tienes la playlist abierta: un tema a la vez, más o
+menos un segundo cada uno, sin que tengas que apretar nada (abajo dice,
+por ejemplo, "Analizando BPM y key: 3 de 12"). Mientras espera, la celda
+muestra "…". Lo calculado aparece en cursiva, porque es una estimación:
+el BPM casi siempre sale exacto, y la key acierta más o menos 2 de cada 3
+veces (cuando no, suele quedar a un paso en la rueda de Camelot). El
+resultado queda guardado en la playlist y no se vuelve a calcular, salvo
+que cambies el archivo.
+
+Si en vez de un valor queda "—", al pasar el mouse dice por qué. Por
+ejemplo: un tema sin pulso claro (una acapella, algo ambient) no tiene
+BPM; un archivo dañado no se puede analizar; y Chrome, Edge y Firefox no
+leen archivos AIFF, así que esos quedan sin analizar (en Safari sí se
+analizan).
+
 
 10. ELEGIR Y BAJAR CADA TEMA
 ----------------------------
-  1. En un tema con "Revisar", clic en el tema (o en "Ver opciones", a
-     la derecha). Los candidatos se abren justo debajo; otro clic en el
-     tema los vuelve a esconder.
+  1. En un tema con "Revisar", clic en el tema (o en "Ver opciones",
+     en el menú "···" a la derecha). Los candidatos se abren justo
+     debajo; otro clic en el tema los vuelve a esconder.
   2. Aparecen hasta 5 archivos encontrados, el mejor arriba. Cada uno
      muestra algo así (en la página van separados por puntitos):
 
@@ -441,16 +466,16 @@ lo que ya bajaste.
      destacado).
   4. El tema pasa a "Descargando" con una barra de avance. Cuando llega
      al 100% pasa a "Descargado" y muestra el nombre del archivo bajado.
-  5. En los temas "Descargado" aparece el botón "Mostrar archivo": abre la
-     carpeta con el archivo ya marcado, para arrastrarlo directo a
-     Rekordbox. En "Ya lo tienes" hace lo mismo con el archivo de tu
-     colección. Si lo moviste o borraste, abre la carpeta donde debería
-     estar y te avisa.
+  5. En los temas "Descargado", el menú "···" (a la derecha de la fila)
+     tiene "Mostrar archivo": abre la carpeta con el archivo ya marcado,
+     para arrastrarlo directo a Rekordbox. En "Ya lo tienes" hace lo
+     mismo con el archivo de tu colección. Si lo moviste o borraste,
+     abre la carpeta donde debería estar y te avisa.
 
-  Clic en un tema "Descargado" o "Ya lo tienes" (o el botón "Ver ruta")
-  despliega la ruta completa del archivo en tu disco. Clic en esa ruta
-  lo abre directo con tu reproductor (no solo la carpeta, como
-  "Mostrar archivo").
+  Clic en un tema "Descargado" o "Ya lo tienes" (o "Ver ruta", en el
+  menú "···") despliega la ruta completa del archivo en tu disco. Clic
+  en esa ruta lo abre directo con tu reproductor (no solo la carpeta,
+  como "Mostrar archivo").
 
   Por defecto lo abre con lo que tu sistema tenga asociado a ese tipo de
   archivo. Si prefieres que se abra siempre con un programa en particular
@@ -494,6 +519,16 @@ Cambiar el orden de los temas:
   original", a la derecha de las pestañas (aparece solo si cambiaste el
   orden). Te pide confirmar, porque el orden que armaste se pierde.
 
+  Para guardar la playlist tal como está: botón "Guardar playlist", al
+  lado de "Reproducir todo". Guarda donde tú elijas una copia de la
+  lista (.m3u8) con los temas que ya tienes, en el orden de la tabla. A
+  diferencia del .m3u8 de la carpeta de la playlist (que se actualiza
+  solo cada vez que cambias el orden), esta copia no cambia: sirve para
+  guardar una versión del orden, abrirla en VLC u otro reproductor, o
+  llevarla a otro programa. En Chrome y Edge se abre el cuadro para
+  elegir dónde guardarla; en otros navegadores queda en tu carpeta de
+  descargas.
+
 Escuchar y mezclar en la página (decks A y B):
   Arriba a la izquierda, bajo "+ Nueva playlist", está el botón
   "Decks": muestra u oculta, arriba de la lista (como en Rekordbox), dos
@@ -526,7 +561,11 @@ Escuchar y mezclar en la página (decks A y B):
     - VOLUMEN: súbelo o bájalo para mezclar a mano entre los dos decks;
     - TEMPO: acelera o frena el tema hasta un 8%, sin cambiarle el tono,
       para igualar el BPM de oído. Doble clic en el fader (o clic en el
-      número) lo vuelve a 0.
+      número) lo vuelve a 0;
+    - arriba, el BPM y la key del tema (si se conocen, igual que en la
+      tabla, y en cursiva si los calculó GrabList). El BPM ya va con el
+      tempo aplicado: es el número que tienes que igualar con el otro deck
+      (en color si el tempo lo cambió).
 
   Escuchar de corrido: si usas un solo deck, cuando termina un tema sigue
   el siguiente de la playlist, en el orden que tenga la tabla en ese
@@ -555,8 +594,8 @@ Escuchar y mezclar en la página (decks A y B):
       audífonos) y no hay sincronización automática: los golpes se
       alinean de oído, con el tempo y el momento en que das play.
 
-  Cada tema tiene además un botón "Borrar" (junto a los demás botones de
-  acciones): saca ese tema de la playlist, nada más. No borra ningún
+  Cada tema tiene además un tacho de basura (el último botón de la
+  fila): saca ese tema de la playlist, nada más. No borra ningún
   archivo que ya hayas bajado, y pide confirmar antes de hacerlo porque
   no se puede deshacer.
 
@@ -602,9 +641,10 @@ Si una descarga no avanza:
   en Soulseek: no es que algo esté roto.
 
 Si bajaste el tema equivocado:
-  En los temas "Descargado" hay un botón "Buscar otra vez": lo vuelve a
-  pendiente para que busques y elijas de nuevo. (El archivo que ya bajaste
-  no se borra: si no lo quieres, bórralo tú de la carpeta de descargas.)
+  En los temas "Descargado", el menú "···" tiene "Buscar otra vez": lo
+  vuelve a pendiente para que busques y elijas de nuevo. (El archivo que
+  ya bajaste no se borra: si no lo quieres, bórralo tú de la carpeta de
+  descargas.)
 
   El lápiz al lado del nombre también sirve en temas "Descargado" o
   "Descargando", pero ahí solo corrige cómo se ve en la lista: el
@@ -620,8 +660,9 @@ Cuando un tema sale "Sin resultados":
      nombre del tema, arregla el artista o el título y Enter (o
      "Guardar"). Se vuelve a buscar solo, con el texto corregido.
      (Escape o "Cancelar" para salir sin cambiar nada.)
-  2. Clic en "Ver opciones": debajo del tema aparecen botones para abrir
-     la búsqueda en Bandcamp, SoundCloud y YouTube en tu navegador.
+  2. Clic en el tema (o "Ver opciones" en el menú "···"): debajo
+     aparecen botones para abrir la búsqueda en Bandcamp, SoundCloud y
+     YouTube en tu navegador.
      - "Resultados directos en Bandcamp" trae links a temas de Bandcamp
        que se parecen: clic para ir a la página del tema.
      - YouTube sirve para escuchar y confirmar que es el tema, pero no
@@ -646,6 +687,18 @@ Para buscar todos los que faltan en otro lado:
 
   Pégalo donde quieras (Bloc de notas, un chat, tu lista para Bandcamp)
   con Ctrl + V (Windows) o Cmd + V (Mac).
+
+Para comprar los temas y apoyar a los artistas:
+  Cada tema tiene un botón "Comprar", salvo los que ya tienes en
+  Rekordbox. Abre la búsqueda de ese tema en Bandcamp, Beatport, Juno
+  Download o Traxsource. Bandcamp va primero: ahí el pago le llega más
+  directo al artista.
+
+  Arriba de la playlist, "Lista de compras (6)" abre un panel con todos
+  los temas que todavía no tienes, cada uno con links a Bandcamp y
+  Beatport. Cuando compres uno, marca "Ya lo compré": queda tachado y
+  se guarda en la playlist. "Copiar lista" copia los que te falta
+  comprar, uno por línea. Esc o la ✕ cierran el panel.
 
 Para compartir una playlist completa con un amigo:
   El ícono de compartir (los tres puntitos conectados) manda TODOS los
@@ -705,6 +758,8 @@ Los temas que bajas:
   algo cambie se vuelve a escribir, así que el orden se cambia desde la
   página. En playlists de antes de esta versión aparece la primera vez
   que cambias el orden, usas "Reproducir todo" o baja un tema nuevo.
+  Si quieres una copia que no cambie, usa "Guardar playlist" (sección
+  10): esa la guardas donde tú elijas.
 
   La carpeta toma el nombre que tenía la playlist cuando bajaste el
   primer tema. Si después renombras la playlist, la carpeta NO cambia
@@ -744,7 +799,8 @@ todavía se llama "Colas" (nombre técnico, viejo):
 
   Son archivos .json. NO los abras, edites ni borres a mano: se puede
   romper o perder la playlist. Para todo eso usa la página. Si quieres
-  respaldar tus playlists, copia la carpeta completa a otro lado.
+  respaldar tus playlists, copia la carpeta completa a otro lado. Ahí
+  también queda guardado el BPM y la key que calculó GrabList (sección 9).
 
 Este mismo LEEME:
   También queda una copia en Música/DJAssist Grabber, para que lo tengas
