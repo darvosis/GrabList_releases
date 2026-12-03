@@ -73,6 +73,9 @@ h2 + .steps, h2 + .feats { margin-top: 24px; }
 .top nav a:not(.btn) { text-decoration: none; color: var(--muted); }
 .top nav a:not(.btn):hover { color: var(--paper); }
 .top .btn { padding: 10px 16px; font-size: 13px; }
+.top .lang { background: none; border: 1px solid var(--border-strong); border-radius: 2px; color: var(--paper); padding: 9px 12px; cursor: pointer; font: inherit; letter-spacing: inherit; text-transform: inherit; }
+.top .lang:hover { border-color: var(--paper); }
+.top .lang:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
 
 /* portada */
 .hero { text-align: center; padding-top: 48px; }
@@ -135,44 +138,45 @@ footer nav a:hover { color: var(--paper); }
 
 <header class="wrap top">
   <a class="brand" href="./">GrabList</a>
-  <nav aria-label="Principal">
-    <a href="#como-funciona">Cómo funciona</a>
+  <nav aria-label="Principal" data-en-aria-label="Main">
+    <a href="#como-funciona" data-en="How it works">Cómo funciona</a>
     <a href="tutorial/">Tutorial</a>
-    <a class="btn" href="https://github.com/darvosis/GrabList_releases/releases/latest">Descargar</a>
+    <button class="lang" type="button" lang="en" hidden>English</button>
+    <a class="btn" href="https://github.com/darvosis/GrabList_releases/releases/latest" data-en="Download">Descargar</a>
   </nav>
 </header>
 
 <main>
   <div class="hero wrap">
-    <p class="label">Gratis · Windows y Mac</p>
+    <p class="label" data-en="Free · Windows and Mac">Gratis · Windows y Mac</p>
     <h1>GrabList</h1>
-    <p class="lead">Carga una playlist y GrabList busca cada tema por ti. Tú eliges qué bajar, y cada tema trae su botón Comprar para llevarte a Bandcamp, Beatport, Juno o Traxsource.</p>
+    <p class="lead" data-en="Load a playlist and GrabList searches for every track. You choose what to download, and every track has a Buy button that takes you to Bandcamp, Beatport, Juno or Traxsource.">Carga una playlist y GrabList busca cada tema por ti. Tú eliges qué bajar, y cada tema trae su botón Comprar para llevarte a Bandcamp, Beatport, Juno o Traxsource.</p>
     <div class="actions">
-      <a class="btn" href="https://github.com/darvosis/GrabList_releases/releases/latest">Descargar GrabList</a>
-      <a class="btn ghost" href="tutorial/">Ver el tutorial</a>
+      <a class="btn" href="https://github.com/darvosis/GrabList_releases/releases/latest" data-en="Download GrabList">Descargar GrabList</a>
+      <a class="btn ghost" href="tutorial/" data-en="Tutorial (in Spanish)">Ver el tutorial</a>
     </div>
-    <p class="req">Plugin para Nicotine+ · el instalador te ayuda con lo que falte</p>
+    <p class="req" data-en="Nicotine+ plugin · the app is in Spanish for now · the installer helps you with anything missing">Plugin para Nicotine+ · el instalador te ayuda con lo que falte</p>
   </div>
   <div class="shot">
-    <img src="assets/comprar.webp" width="2000" height="1042" alt="GrabList con una playlist de ocho temas en distintos estados (descargado, bajando, por revisar, ya lo tienes) y el menú Comprar abierto con Bandcamp, Beatport, Juno Download y Traxsource">
+    <img src="assets/comprar.webp" data-en-alt="GrabList with an eight-track playlist in different states (downloaded, downloading, to review, already in your library) and the Buy menu open with Bandcamp, Beatport, Juno Download and Traxsource" width="2000" height="1042" alt="GrabList con una playlist de ocho temas en distintos estados (descargado, bajando, por revisar, ya lo tienes) y el menú Comprar abierto con Bandcamp, Beatport, Juno Download y Traxsource">
   </div>
 
   <section id="como-funciona">
     <div class="wrap">
-      <p class="label">Cómo funciona</p>
-      <h2>Tres pasos</h2>
+      <p class="label" data-en="How it works">Cómo funciona</p>
+      <h2 data-en="Three steps">Tres pasos</h2>
       <div class="steps">
         <div class="step">
-          <h3>Carga tu playlist</h3>
-          <p>Un .txt, .csv o .m3u, el XML de Rekordbox o una captura de pantalla de la tracklist.</p>
+          <h3 data-en="Load your playlist">Carga tu playlist</h3>
+          <p data-en="A .txt, .csv or .m3u file, a Rekordbox XML or a screenshot of the tracklist.">Un .txt, .csv o .m3u, el XML de Rekordbox o una captura de pantalla de la tracklist.</p>
         </div>
         <div class="step">
-          <h3>Elige cada archivo</h3>
-          <p>GrabList busca tema por tema en Soulseek y te muestra los candidatos con su calidad. Nada se baja solo: tú decides.</p>
+          <h3 data-en="Pick each file">Elige cada archivo</h3>
+          <p data-en="GrabList searches Soulseek track by track and shows you the candidates with their quality. Nothing downloads on its own: you decide.">GrabList busca tema por tema en Soulseek y te muestra los candidatos con su calidad. Nada se baja solo: tú decides.</p>
         </div>
         <div class="step">
-          <h3>Compra lo que suena</h3>
-          <p>El menú Comprar de cada tema te lleva directo a la tienda, y la Lista de compras junta todo lo que te falta.</p>
+          <h3 data-en="Buy the tracks">Compra lo que suena</h3>
+          <p data-en="Each track’s Buy menu takes you straight to the store, and the Shopping list gathers everything you’re missing.">El menú Comprar de cada tema te lleva directo a la tienda, y la Lista de compras junta todo lo que te falta.</p>
         </div>
       </div>
     </div>
@@ -181,47 +185,47 @@ footer nav a:hover { color: var(--paper); }
   <section id="apoya">
     <div class="wrap buy">
       <div>
-        <p class="label">Lista de compras</p>
-        <h2>Compra la música que tocas</h2>
-        <p>Arriba de cada playlist, la Lista de compras reúne los temas que todavía no tienes, cada uno con su link a Bandcamp y Beatport.</p>
-        <p>Marca «Ya lo compré» a medida que pagas y lleva la cuenta de lo que falta. Con «Copiar lista» te la llevas a donde quieras.</p>
-        <ul class="stores" aria-label="Tiendas del menú Comprar">
+        <p class="label" data-en="Shopping list">Lista de compras</p>
+        <h2 data-en="Buy the music you play">Compra la música que tocas</h2>
+        <p data-en="At the top of each playlist, the Shopping list gathers the tracks you don’t own yet, each with its link to Bandcamp and Beatport.">Arriba de cada playlist, la Lista de compras reúne los temas que todavía no tienes, cada uno con su link a Bandcamp y Beatport.</p>
+        <p data-en="Tick off each track as you pay and keep count of what’s left. Copy the list to take it anywhere.">Marca «Ya lo compré» a medida que pagas y lleva la cuenta de lo que falta. Con «Copiar lista» te la llevas a donde quieras.</p>
+        <ul class="stores" aria-label="Tiendas del menú Comprar" data-en-aria-label="Stores in the Buy menu">
           <li>Bandcamp</li><li>Beatport</li><li>Juno</li><li>Traxsource</li>
         </ul>
       </div>
-      <img src="assets/lista-compras.webp" width="756" height="1720" loading="lazy" alt="Panel Lista de compras: siete temas con botones a Bandcamp y Beatport, casillas «Ya lo compré» y el avance «1 de 7 comprados»">
+      <img src="assets/lista-compras.webp" data-en-alt="Shopping list panel: seven tracks with Bandcamp and Beatport buttons, bought-it checkboxes and the progress counter “1 of 7 bought”" width="756" height="1720" loading="lazy" alt="Panel Lista de compras: siete temas con botones a Bandcamp y Beatport, casillas «Ya lo compré» y el avance «1 de 7 comprados»">
     </div>
   </section>
 
   <section id="funciones">
     <div class="wrap">
-      <p class="label">Funciones</p>
-      <h2>Qué más hace</h2>
+      <p class="label" data-en="Features">Funciones</p>
+      <h2 data-en="What else it does">Qué más hace</h2>
       <div class="feats">
-        <div class="feat"><h3>De captura a playlist</h3><p>Sube la foto de una tracklist y GrabList la lee por ti. Corriges lo que haga falta antes de crearla.</p></div>
-        <div class="feat"><h3>Ya lo tienes</h3><p>Con tu colección de Rekordbox, GrabList salta los temas que ya están en tu biblioteca.</p></div>
-        <div class="feat"><h3>Decks A y B</h3><p>Escucha dos temas a la vez y prueba la mezcla sin salir del navegador.</p></div>
-        <div class="feat"><h3>BPM y key</h3><p>La tabla muestra el BPM y la key en Camelot que traen los tags de cada archivo.</p></div>
-        <div class="feat"><h3>Si no aparece</h3><p>Cuando un tema no está en Soulseek, te arma la búsqueda en Bandcamp y SoundCloud.</p></div>
-        <div class="feat"><h3>Sin tocar el mouse</h3><p>Revisa candidatos, baja y cambia de pestaña con atajos de teclado.</p></div>
+        <div class="feat"><h3 data-en="From screenshot to playlist">De captura a playlist</h3><p data-en="Upload a photo of a tracklist and GrabList reads it for you. Fix anything you need before creating the playlist.">Sube la foto de una tracklist y GrabList la lee por ti. Corriges lo que haga falta antes de crearla.</p></div>
+        <div class="feat"><h3 data-en="Already yours">Ya lo tienes</h3><p data-en="With your Rekordbox collection, GrabList skips the tracks already in your library.">Con tu colección de Rekordbox, GrabList salta los temas que ya están en tu biblioteca.</p></div>
+        <div class="feat"><h3 data-en="Decks A and B">Decks A y B</h3><p data-en="Play two tracks at once and test the blend without leaving the browser.">Escucha dos temas a la vez y prueba la mezcla sin salir del navegador.</p></div>
+        <div class="feat"><h3 data-en="BPM and key">BPM y key</h3><p data-en="The table shows the BPM and Camelot key from each file’s tags.">La tabla muestra el BPM y la key en Camelot que traen los tags de cada archivo.</p></div>
+        <div class="feat"><h3 data-en="If it’s not there">Si no aparece</h3><p data-en="When a track isn’t on Soulseek, GrabList builds the search on Bandcamp and SoundCloud for you.">Cuando un tema no está en Soulseek, te arma la búsqueda en Bandcamp y SoundCloud.</p></div>
+        <div class="feat"><h3 data-en="Hands off the mouse">Sin tocar el mouse</h3><p data-en="Review candidates, download and switch tabs with keyboard shortcuts.">Revisa candidatos, baja y cambia de pestaña con atajos de teclado.</p></div>
       </div>
     </div>
   </section>
 
   <section id="instalar" class="paper">
     <div class="wrap">
-      <p class="label">Instalación</p>
-      <h2>Cómo se instala</h2>
-      <p class="lead">GrabList es un plugin de Nicotine+, el cliente de Soulseek. No necesitas usar la terminal.</p>
+      <p class="label" data-en="Installation">Instalación</p>
+      <h2 data-en="How to install">Cómo se instala</h2>
+      <p class="lead" data-en="GrabList is a plugin for Nicotine+, the Soulseek client. No terminal needed.">GrabList es un plugin de Nicotine+, el cliente de Soulseek. No necesitas usar la terminal.</p>
       <ol>
-        <li>Descarga el ZIP de la última versión y descomprímelo.</li>
-        <li>Haz doble clic en <code>Instalar.bat</code> (Windows) o <code>Instalar.command</code> (Mac). Si te falta Python 3 o Nicotine+, el instalador te lleva a su página oficial.</li>
-        <li>En Nicotine+, abre Preferencias → Plugins y activa GrabList.</li>
-        <li>Abre <code>http://127.0.0.1:8765</code> en tu navegador y carga tu primera playlist.</li>
+        <li data-en="Download the ZIP of the latest version and unzip it.">Descarga el ZIP de la última versión y descomprímelo.</li>
+        <li data-en="Double-click <code>Instalar.bat</code> (Windows) or <code>Instalar.command</code> (Mac). If you’re missing Python 3 or Nicotine+, the installer takes you to their official page.">Haz doble clic en <code>Instalar.bat</code> (Windows) o <code>Instalar.command</code> (Mac). Si te falta Python 3 o Nicotine+, el instalador te lleva a su página oficial.</li>
+        <li data-en="In Nicotine+, open Preferences → Plugins and enable GrabList.">En Nicotine+, abre Preferencias → Plugins y activa GrabList.</li>
+        <li data-en="Open <code>http://127.0.0.1:8765</code> in your browser and load your first playlist.">Abre <code>http://127.0.0.1:8765</code> en tu navegador y carga tu primera playlist.</li>
       </ol>
       <div class="actions">
-        <a class="btn" href="https://github.com/darvosis/GrabList_releases/releases/latest">Descargar GrabList</a>
-        <a class="btn ghost" href="tutorial/">Tutorial paso a paso</a>
+        <a class="btn" href="https://github.com/darvosis/GrabList_releases/releases/latest" data-en="Download GrabList">Descargar GrabList</a>
+        <a class="btn ghost" href="tutorial/" data-en="Step-by-step tutorial (in Spanish)">Tutorial paso a paso</a>
       </div>
     </div>
   </section>
@@ -230,9 +234,9 @@ footer nav a:hover { color: var(--paper); }
 <footer>
   <div class="wrap">
     <div class="made">
-      <span>Hecho por<img src="assets/darvosis-logo.png" alt="darvosis" width="114" height="30"></span>
+      <span><span data-en="Made by">Hecho por</span><img src="assets/darvosis-logo.png" alt="darvosis" width="114" height="30"></span>
     </div>
-    <nav aria-label="darvosis en redes">
+    <nav aria-label="darvosis en redes" data-en-aria-label="darvosis on social media">
       <a href="https://www.instagram.com/darvosis/">Instagram</a>
       <a href="https://soundcloud.com/darvosis">SoundCloud</a>
       <a href="https://www.youtube.com/@darvosisdj">YouTube</a>
@@ -240,6 +244,36 @@ footer nav a:hover { color: var(--paper); }
     </nav>
   </div>
 </footer>
+
+<script>
+// Idioma: ?lang=en muestra la página en inglés. El texto en inglés va en data-en (y data-en-alt, data-en-aria-label);
+// el español original se guarda en data-es la primera vez, para poder volver.
+const langBtn = document.querySelector('.lang');
+function setLang(lang) {
+  document.documentElement.lang = lang;
+  for (const el of document.querySelectorAll('[data-en], [data-en-alt], [data-en-aria-label]')) {
+    for (const attr of ['', 'alt', 'aria-label']) {
+      const suffix = attr && '-' + attr;
+      if (!el.hasAttribute('data-en' + suffix)) continue;
+      if (!el.hasAttribute('data-es' + suffix)) el.setAttribute('data-es' + suffix, attr ? el.getAttribute(attr) : el.innerHTML);
+      const text = el.getAttribute('data-' + lang + suffix);
+      if (attr) el.setAttribute(attr, text); else el.innerHTML = text;
+    }
+  }
+  langBtn.textContent = lang === 'en' ? 'Español' : 'English';
+  langBtn.lang = lang === 'en' ? 'es' : 'en';
+  document.querySelector('.brand').search = lang === 'en' ? '?lang=en' : '';
+}
+langBtn.hidden = false;
+langBtn.onclick = () => {
+  const lang = document.documentElement.lang === 'en' ? 'es' : 'en';
+  const url = new URL(location.href);
+  if (lang === 'en') url.searchParams.set('lang', 'en'); else url.searchParams.delete('lang');
+  history.replaceState(null, '', url);
+  setLang(lang);
+};
+if (new URLSearchParams(location.search).get('lang') === 'en') setLang('en');
+</script>
 
 </body>
 </html>
