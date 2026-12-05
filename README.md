@@ -15,7 +15,7 @@ bajar de cada track — nada se descarga solo.
 > [!WARNING]
 > **GrabList funciona dentro de Nicotine+, y una versión nueva de Nicotine+
 > puede dejarlo sin funcionar.** Nicotine+ cambia por dentro de una versión
-> a otra. La v1.5 ya está adaptada a lo que viene en Nicotine+ 3.4, pero no
+> a otra. Desde la v1.5 está adaptado a lo que viene en Nicotine+ 3.4, pero no
 > hay garantía para las siguientes. Si después de actualizar Nicotine+
 > GrabList deja de buscar o de bajar temas, escribe a
 > [@darvosis](https://www.instagram.com/darvosis/) y, mientras se arregla,
@@ -36,8 +36,11 @@ bajar de cada track — nada se descarga solo.
    - **Windows**: `Instalar.bat`
 3. Sigue las instrucciones en pantalla (si no tienes Python o Nicotine+
    instalados, el instalador te lleva a la página oficial para bajarlos)
-4. Abre Nicotine+ → Preferencias → Plugins → activa **GrabList**
-5. Abre [http://127.0.0.1:8765](http://127.0.0.1:8765) en el navegador
+4. En Nicotine+ → Preferencias → Compartidos, comparte tu carpeta de música
+   (al menos 50 temas) y la carpeta de descargas. **Sin eso GrabList no busca
+   ni baja**, y tampoco si tu subida está limitada a menos de 50 KB/s
+5. Abre Nicotine+ → Preferencias → Plugins → activa **GrabList**
+6. Abre [http://127.0.0.1:8765](http://127.0.0.1:8765) en el navegador
 
 Requiere Python 3 instalado en tu computador (el instalador te avisa y te
 manda a bajarlo si no lo tienes).

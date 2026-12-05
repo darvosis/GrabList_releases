@@ -66,6 +66,8 @@ PARTE 1 - INSTALACIÓN
   - La carpeta de GrabList (te la pasa quien te recomendó esto,
     normalmente como un archivo .zip).
   - Unos 15 minutos la primera vez.
+  - Música tuya para compartir en Soulseek: al menos 50 temas.
+    GrabList no busca ni baja nada si no compartes (sección 17).
 
 No necesitas saber programar ni usar la "terminal". Todo es con doble
 clic.
@@ -183,9 +185,13 @@ Abre Nicotine+. La primera vez te hace unas preguntas:
     (Si no la eliges, Nicotine+ usa una carpeta escondida y después te
     va a costar encontrar tus temas. Ver sección 13 para cambiarla.)
 
-  Carpetas compartidas:
-    Elige al menos una carpeta con música para compartir. Lee la sección
-    17 para entender por qué es importante.
+  Carpetas compartidas (OBLIGATORIO):
+    GrabList no busca ni baja temas si no compartes. Agrega:
+      - tu carpeta de música (al menos 50 temas), y
+      - la carpeta de descargas que elegiste arriba, para que lo que
+        bajes también vuelva a la red.
+    Compártelas con todo el mundo, no solo con amigos. La sección 17
+    explica por qué.
 
 Cuando termines, arriba debería decir que estás conectado.
 
@@ -627,6 +633,11 @@ Bajar varios de una (coincidencia exacta):
     - y está en el formato preferido (MP3 a 320kbps).
   Te pide confirmar antes. Los temas que no calzan exacto quedan en
   "Revisar" para que los elijas a mano como siempre.
+  Para no saturar a nadie, no manda más de 3 temas a la vez de una
+  misma persona: si un tema exacto solo lo tiene alguien a quien ya le
+  estás bajando 3, ese tema se queda en "Revisar" y la página te
+  avisa. Vuelve a apretar el botón cuando terminen esas descargas, o
+  elígelo a mano.
   Dentro de "Ver opciones", los candidatos exactos tienen la etiqueta
   "Coincidencia exacta".
 
@@ -779,6 +790,11 @@ Los temas que bajas:
     "GrabList" -> botón "Settings" (Ajustes) -> en "Carpeta donde
     se crea una carpeta por cada playlist" elige la carpeta que quieras.
     Si lo dejas vacío, se usa la carpeta de descargas de Nicotine+.
+    Esa carpeta nueva también tiene que estar compartida en Nicotine+
+    (sección 17): si no, GrabList deja de buscar y bajar.
+    Ojo: una vez que eliges una carpeta, Nicotine+ no deja vaciar ese
+    campo. Para volver a la carpeta de descargas de Nicotine+, elige esa
+    misma carpeta.
 
   Si no te acuerdas cuál es, o quieres cambiarla:
     Nicotine+ -> menú -> Preferencias -> "Descargas" ("Downloads") ->
@@ -849,6 +865,13 @@ PARTE 3 - AYUDA
   - Revisa los consejos de la sección 8 (captura nítida, solo la lista).
   - Siempre puedes escribir o pegar la lista a mano en un .txt.
 
+"Arriba sale un aviso rojo: GrabList no busca ni baja temas hasta que
+compartas música"
+  - El aviso dice exactamente qué falta. Arréglalo en Nicotine+ (la
+    sección 17 explica cada caso) y aprieta "Ya lo arreglé, revisar de
+    nuevo". Lo demás de la página (tus playlists, los decks, la lista de
+    compras) sigue funcionando mientras tanto.
+
 "La descarga se queda pegada en 0%"
   - Normal en Soulseek. Elige otro candidato con "slot libre" (sección 10).
 
@@ -910,14 +933,25 @@ Soulseek funciona porque la gente comparte. No hay un servidor con la
 música: cada tema que bajas te lo está mandando otra persona desde su
 propio computador.
 
-  - Comparte algo. Mucha gente bloquea o pone al final de la fila a
-    quienes bajan sin compartir nada. Si compartes, vas a bajar más
-    rápido y con menos rechazos.
-    Nicotine+ -> Preferencias -> "Compartidos" ("Shares") -> agrega una
-    carpeta con música.
+  - Comparte. GrabList no busca ni baja nada hasta que cumples estas
+    tres cosas (si falta algo, la página te dice qué arriba, en rojo):
+      1. Compartes al menos 50 temas con todo el mundo. Compartir solo
+         con amigos no cuenta.
+      2. La carpeta donde GrabList guarda tus descargas está compartida:
+         lo que bajas vuelve a la red.
+      3. Tu subida no está limitada a menos de 50 KB/s. Lo mejor es sin
+         límite.
+    Las carpetas se agregan en Nicotine+ -> Preferencias -> "Compartidos"
+    ("Shares"). La velocidad de subida se ajusta en Preferencias ->
+    "Subidas" ("Uploads").
+    Mucha gente bloquea o pone al final de la fila a quienes bajan sin
+    compartir nada. Si compartes, vas a bajar más rápido y con menos
+    rechazos.
   - No te desesperes. Si alguien tiene una fila larga, espera o elige
     a otra persona. No le mandes mensajes apurándolo.
   - No bajes discografías completas de una misma persona de golpe.
+    "Descargar (N) tracks" ya se cuida de esto: no pide más de 3 temas
+    a la vez a la misma persona.
   - Si un tema lo encuentras en Bandcamp y te gusta mucho, cómpralo: así
     apoyas al artista para que siga sacando música.
 
