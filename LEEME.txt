@@ -705,11 +705,20 @@ Para comprar los temas y apoyar a los artistas:
   Download o Traxsource. Bandcamp va primero: ahí el pago le llega más
   directo al artista.
 
-  Arriba de la playlist, "Lista de compras (6)" abre un panel con todos
-  los temas que todavía no tienes, cada uno con links a Bandcamp y
-  Beatport. Cuando compres uno, marca "Ya lo compré": queda tachado y
-  se guarda en la playlist. "Copiar lista" copia los que te falta
-  comprar, uno por línea. Esc o la ✕ cierran el panel.
+  La lista de compras empieza vacía y tú eliges qué temas van: abre
+  "Comprar" en la fila del tema y elige "Agregar a la lista de compras".
+  Arriba de la playlist, "Lista de compras (6)" abre un panel con los
+  temas que agregaste, cada uno con links a Bandcamp y Beatport. Cuando compres uno, marca "Ya lo compré": queda tachado y
+  se guarda en la playlist. "Marcar todos como comprados" (arriba de la
+  lista) los marca o desmarca todos de una vez. "Copiar lista" copia
+  los que te falta comprar, uno por línea.
+  Para sacar un tema de la lista, usa la ✕ de su fila o "Quitar de la
+  lista de compras" en su menú "Comprar". "Limpiar lista" (abajo) los saca todos; te pide confirmar.
+  Los temas siguen en la playlist: solo dejan de aparecer en la lista
+  de compras. Si te equivocas, haz click en el aviso que aparece abajo
+  para deshacer. Si corriges el artista o el título de un tema, sigue
+  en la lista, pero sin marcar como comprado.
+  Esc o la ✕ de arriba a la derecha cierran el panel.
 
 Para compartir una playlist completa con un amigo:
   El ícono de compartir (los tres puntitos conectados) manda TODOS los
