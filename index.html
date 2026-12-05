@@ -103,6 +103,7 @@ h2 + .steps, h2 + .feats { margin-top: 24px; }
 
 /* funciones */
 .feats { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
+.feats.four { grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); }
 .feat { background: var(--panel); border: 1px solid var(--border); border-radius: 2px; padding: 24px; }
 
 /* instalación: banda de papel, tinta negra */
@@ -176,7 +177,7 @@ footer nav a:hover { color: var(--paper); }
         </div>
         <div class="step">
           <h3 data-en="Buy the tracks">Compra lo que suena</h3>
-          <p data-en="Each track’s Buy menu takes you straight to the store, and the Shopping list gathers everything you’re missing.">El menú Comprar de cada tema te lleva directo a la tienda, y la Lista de compras junta todo lo que te falta.</p>
+          <p data-en="Each track’s Buy menu takes you straight to the store or adds the track to your Shopping list.">El menú Comprar de cada tema te lleva directo a la tienda o lo agrega a tu Lista de compras.</p>
         </div>
       </div>
     </div>
@@ -187,13 +188,27 @@ footer nav a:hover { color: var(--paper); }
       <div>
         <p class="label" data-en="Shopping list">Lista de compras</p>
         <h2 data-en="Buy the music you play">Compra la música que tocas</h2>
-        <p data-en="At the top of each playlist, the Shopping list gathers the tracks you don’t own yet, each with its link to Bandcamp and Beatport.">Arriba de cada playlist, la Lista de compras reúne los temas que todavía no tienes, cada uno con su link a Bandcamp y Beatport.</p>
+        <p data-en="At the top of each playlist, the Shopping list gathers the tracks you picked to buy, each with its link to Bandcamp and Beatport.">Arriba de cada playlist, la Lista de compras reúne los temas que elegiste comprar, cada uno con su link a Bandcamp y Beatport.</p>
         <p data-en="Tick off each track as you pay and keep count of what’s left. Copy the list to take it anywhere.">Marca «Ya lo compré» a medida que pagas y lleva la cuenta de lo que falta. Con «Copiar lista» te la llevas a donde quieras.</p>
         <ul class="stores" aria-label="Tiendas del menú Comprar" data-en-aria-label="Stores in the Buy menu">
           <li>Bandcamp</li><li>Beatport</li><li>Juno</li><li>Traxsource</li>
         </ul>
       </div>
       <img src="assets/lista-compras.webp" data-en-alt="Shopping list panel: seven tracks with Bandcamp and Beatport buttons, bought-it checkboxes and the progress counter “1 of 7 bought”" width="756" height="1720" loading="lazy" alt="Panel Lista de compras: siete temas con botones a Bandcamp y Beatport, casillas «Ya lo compré» y el avance «1 de 7 comprados»">
+    </div>
+  </section>
+
+  <section id="compartir">
+    <div class="wrap">
+      <p class="label" data-en="Sharing">Compartir</p>
+      <h2 data-en="Sharing is required">Compartir es obligatorio</h2>
+      <p class="lead" data-en="Soulseek works because everyone shares their music. If any of these rules is missing, GrabList won’t search or download, and it shows a red notice with what to fix in Nicotine+.">Soulseek funciona porque cada persona comparte su música. Si falta alguna de estas reglas, GrabList no busca ni baja, y te muestra un aviso rojo con lo que hay que arreglar en Nicotine+.</p>
+      <div class="feats four">
+        <div class="feat"><h3 data-en="At least 50 tracks">Al menos 50 temas</h3><p data-en="Shared with everyone. Sharing only with buddies doesn’t count.">Compartidos con todo el mundo. Compartir solo con amigos no cuenta.</p></div>
+        <div class="feat"><h3 data-en="Your downloads, shared">Tus descargas, compartidas</h3><p data-en="The folder where GrabList saves your downloads is shared too, so what you get goes back to the network.">La carpeta donde GrabList guarda lo que bajas también se comparte: lo que bajas vuelve a la red.</p></div>
+        <div class="feat"><h3 data-en="Upload of 50 KB/s or more">Subida de 50 KB/s o más</h3><p data-en="Better with no limit. If your upload is capped below 50 KB/s, GrabList won’t download.">Mejor sin límite. Si tu subida está limitada a menos de 50 KB/s, GrabList no baja.</p></div>
+        <div class="feat"><h3 data-en="3 tracks per person">3 temas por persona</h3><p data-en="GrabList never asks the same person for more than 3 tracks at once, so nobody gets swamped.">GrabList nunca le pide más de 3 temas a la vez a una misma persona, para no saturar a nadie.</p></div>
+      </div>
     </div>
   </section>
 
